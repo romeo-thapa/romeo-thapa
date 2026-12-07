@@ -14,6 +14,8 @@
 </div>
 
 
+<img align="right" width="180" alt="Bunny coding" src="./coding-bunny.gif" />
+
 ### 💫 About Me:
 🎓 Computer Engineering Student 💻<br>⚙️ Exploring Software Development, AI & Emerging Technologies 🤖<br>🚀 Building • Learning • Experimenting with Code
 
@@ -39,7 +41,7 @@
     <img src="https://www.vectorlogo.zone/logos/gmail/gmail-icon.svg" height="32" width="32" alt="Email" />
   </a>
 </p>
-
+<br clear="both" />
 
 ### 💻 Tech Stack:
 [![My Skills](https://skillicons.dev/icons?i=c,cpp,py,azure,figma,supabase,git,github)](https://skillicons.dev)
