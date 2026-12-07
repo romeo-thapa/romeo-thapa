@@ -10,7 +10,7 @@
 ╚═╝  ╚═╝ ╚═════╝ ╚═╝     ╚═╝╚══════╝ ╚═════╝ 
 ```
 <p align="center">
-  <img src="https://demolab.com" alt="Typing SVG" />
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=D97706&center=true&vCenter=true&width=435&lines=Brewing+code+%26+creativity+%E2%9C%A8%E2%98%95" alt="Typing SVG" /></a>
 </p>
 
 
