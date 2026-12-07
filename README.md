@@ -14,11 +14,11 @@
 </div>
 
 
-## 💫 About Me:
+### 💫 About Me:
 🎓 Computer Engineering Student 💻<br>⚙️ Exploring Software Development, AI & Emerging Technologies 🤖<br>🚀 Building • Learning • Experimenting with Code
 
 
-## 🤝 Connect with me:
+### 🤝 Connect with me:
 <p align="left">
   <a href="https://facebook.com/romeothapa.magar.31" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/facebook/facebook-original.svg" height="32" width="32" alt="Facebook" />
@@ -41,7 +41,7 @@
 </p>
 
 
-## 💻 Tech Stack:
+### 💻 Tech Stack:
 [![My Skills](https://skillicons.dev/icons?i=c,cpp,py,azure,figma,supabase,git,github)](https://skillicons.dev)
 
 
