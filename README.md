@@ -13,13 +13,12 @@
 
 </div>
 
-###
 
-### 💫 About Me:
+## 💫 About Me:
 🎓 Computer Engineering Student 💻<br>⚙️ Exploring Software Development, AI & Emerging Technologies 🤖<br>🚀 Building • Learning • Experimenting with Code
 
 
-### 🤝 Connect with me:
+## 🤝 Connect with me:
 <p align="left">
   <a href="https://facebook.com/romeothapa.magar.31" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/facebook/facebook-original.svg" height="32" width="32" alt="Facebook" />
@@ -42,11 +41,11 @@
 </p>
 
 
-### 💻 Tech Stack:
+## 💻 Tech Stack:
 [![My Skills](https://skillicons.dev/icons?i=c,cpp,py,azure,figma,supabase,git,github)](https://skillicons.dev)
 
 
-### 📊 GitHub Stats:
+## 📊 GitHub Stats:
 <p align="left">
   <img src="https://streak-stats.demolab.com/?user=romeo-thapa&background=151515&border=151515&ring=FF5722&fire=FF5722&currStreakNum=F8D847&sideNums=FF5722&currStreakLabel=F8D847&sideLabels=FE428E&dates=9E9E9E&hide_border=true" alt="GitHub Streak" />
 </p>
@@ -64,7 +63,7 @@
 
 <img src="eren-freedom.gif" width="400"/>
 
-### ✍️ Random Dev Quote
+## ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
 
 
@@ -75,7 +74,7 @@
 
 ---
 
-### 🔝 Top Contributed Repo
+## 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=romeo-thapa&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
