@@ -19,8 +19,28 @@
 🎓 Computer Engineering Student 💻<br>⚙️ Exploring Software Development, AI & Emerging Technologies 🤖<br>🚀 Building • Learning • Experimenting with Code
 
 
-### 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/romeothapa.magar.31) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/__ro_meoo) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/in/romeo-thapa-2190223a3) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/thaparomeo15/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/RomeoThapa84090) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:thaparomeo15@gmail.com) 
+### 🤝 Connect with me:
+<p align="left">
+  <a href="https://facebook.com[X] /romeothapa.magar.31" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/facebook/facebook-original.svg" height="32" width="32" alt="Facebook" />
+  </a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://instagram.com/__ro_meoo" target="_blank">
+    <img src="https://www.vectorlogo.zone/logos/instagram/instagram-icon.svg" height="32" width="32" alt="Instagram" />
+  </a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://linkedin.com/in/romeo-thapa-2190223a3" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" height="32" width="32" alt="LinkedIn" />
+  </a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://pinterest.com/thaparomeo15/" target="_blank">
+    <img src="https://www.vectorlogo.zone/logos/pinterest/pinterest-icon.svg" height="32" width="32" alt="Pinterest" />
+  </a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/RomeoThapa84090" target="_blank">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/twitter/twitter-original.svg" height="32" width="32" alt="X" />
+  </a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:thaparomeo15@gmail.com">
+    <img src="https://www.vectorlogo.zone/logos/gmail/gmail-icon.svg" height="32" width="32" alt="Email" />
+  </a>
+</p>
+
 
 ### 💻 Tech Stack:
 [![My Skills](https://skillicons.dev/icons?i=c,cpp,py,azure,figma,supabase,git,github)](https://skillicons.dev)
