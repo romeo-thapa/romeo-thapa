@@ -47,9 +47,15 @@
 
 
 ### 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=romeo-thapa&theme=github_dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=romeo-thapa&theme=github_dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=romeo-thapa&theme=github_dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="left">
+  <img src="https://streak-stats.demolab.com/?user=romeo-thapa&background=151515&border=151515&ring=FF5722&fire=FF5722&currStreakNum=F8D847&sideNums=FF5722&currStreakLabel=F8D847&sideLabels=FE428E&dates=9E9E9E&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-stats.shion.dev/api?username=romeo-thapa&bg_color=151515&title_color=FE428E&icon_color=FF5722&text_color=FFFFFF&hide_border=true&show_icons=true" height="185" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=romeo-thapa&bg_color=151515&title_color=FE428E&text_color=FFFFFF&hide_border=true&layout=compact" height="185" alt="Top Languages" />
+</p>
+
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=romeo-thapa&theme=blue_navy&no-frame=false&no-bg=false&margin-w=4)
