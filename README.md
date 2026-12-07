@@ -21,7 +21,7 @@
 
 ### 🤝 Connect with me:
 <p align="left">
-  <a href="https://facebook.com[X] /romeothapa.magar.31" target="_blank">
+  <a href="https://facebook.com/romeothapa.magar.31" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/facebook/facebook-original.svg" height="32" width="32" alt="Facebook" />
   </a>&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://instagram.com/__ro_meoo" target="_blank">
