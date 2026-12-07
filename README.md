@@ -14,7 +14,8 @@
 </div>
 
 
-<img align="right" width="180" alt="Bunny coding" src="./coding-bunny.gif" />
+<img align="right" width="245" alt="Bunny coding" src="./coding-bunny.gif" />
+
 
 ### 💫 About Me:
 🎓 Computer Engineering Student 💻<br>⚙️ Exploring Software Development, AI & Emerging Technologies 🤖<br>🚀 Building • Learning • Experimenting with Code
